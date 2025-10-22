@@ -25,4 +25,15 @@ class Film extends Media {
   }
 }
 
+void main() {
+  List<Media> catalogue = [
+    Livre("Harry Poter", "J.K. Rowling"),
+    Film("Titanic", 195)
+  ];
+
+  for (var m in catalogue) {
+    m.afficherType();
+  }
+}
+
 
