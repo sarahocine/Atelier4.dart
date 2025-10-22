@@ -22,4 +22,16 @@ class BaseDeDonnees implements Connectable {
   }
 }
 
+void main() {
+  List<Connectable> services = [
+    ServeurAPI(),
+    BaseDeDonnees(),
+  ];
+
+  for (var s in services) {
+    s.connecter("Sara");
+    s.deconnecter();
+  }
+}
+
 
