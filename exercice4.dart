@@ -7,31 +7,3 @@ class Media {
   }
 }
 
-class Livre extends Media {
-  final String auteur;
-  Livre(String titre, this.auteur) : super(titre);
-
-  void afficherType() {
-    print("Ceci est un Livre : $titre par $auteur.");
-  }
-}
-
-class Film extends Media {
-  final int dureeMinutes;
-  Film(String titre, this.dureeMinutes) : super(titre);
-
-  void afficherType() {
-    print("Ceci est un Film : $titre (${dureeMinutes}min).");
-  }
-}
-
-void main() {
-  List<Media> catalogue = [
-    Livre("1995", "leanardo dicaprio"),
-    Film("Titanic", 180)
-  ];
-
-  for (var m in catalogue) {
-    m.afficherType();
-  }
-}
