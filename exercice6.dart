@@ -12,4 +12,14 @@ class ServeurAPI implements Connectable {
   }
 }
 
+class BaseDeDonnees implements Connectable {
+  void connecter(String utilisateur) {
+    print("BaseDeDonnees : Connexion établie pour $utilisateur.");
+  }
+
+  void deconnecter() {
+    print("BaseDeDonnees : Déconnexion réussie.");
+  }
+}
+
 
