@@ -3,7 +3,7 @@ class Compte {
   final String numeroCompte;
 
   Compte(this.numeroCompte, [this._solde = 0.0]);
-  
+
    double get solde {
     return _solde;
   }
@@ -18,4 +18,10 @@ class Compte {
   }
 
 }
+  void main() {
+  var compte1 = Compte("C001");
+  compte1.depot(150);         
+  print("Solde actuel : ${compte1.solde} \$");
+}
+
   
