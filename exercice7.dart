@@ -6,3 +6,11 @@ class Tache {
     nombreTotal++;
   }
 }
+
+void main() {
+  var T1 = Tache("Aller au travail");
+  var T2 = Tache("Réviser pour le test");
+  var T3 = Tache("regarder un film");
+
+  print("Nombre total de tâches : ${Tache.nombreTotal}");
+}
